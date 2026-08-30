@@ -1,0 +1,20 @@
+{
+  "name": "spotify-clone",
+  "version": "1.0.0",
+  "description": "Spotify Web Player clone with Express backend and music playback",
+  "main": "server.js",
+  "homepage": "https://Nitesh9162.github.io/Spotify-clone",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/prepare-deploy.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

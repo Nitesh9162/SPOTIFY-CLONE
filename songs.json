@@ -1,0 +1,200 @@
+[
+  {
+    "id": 201,
+    "title": "Shri Hanuman Chalisa",
+    "artist": "Gulshan Kumar & Hariharan",
+    "album": "Hanuman Chalisa",
+    "duration": 18,
+    "audioUrl": "public/songs/hanuman_chalisa.wav",
+    "coverUrl": "./asset/card1img.jpeg"
+  },
+  {
+    "id": 202,
+    "title": "Bajrang Baan",
+    "artist": "Lakhbir Singh Lakkha",
+    "album": "Bhakti Sagar",
+    "duration": 16,
+    "audioUrl": "public/songs/bajrang_baan.wav",
+    "coverUrl": "./asset/card2img.jpeg"
+  },
+  {
+    "id": 203,
+    "title": "Jai Shree Ram",
+    "artist": "Ajay-Atul",
+    "album": "Adipurush",
+    "duration": 15,
+    "audioUrl": "public/songs/jai_shree_ram.wav",
+    "coverUrl": "./asset/card3img.jpeg"
+  },
+  {
+    "id": 204,
+    "title": "Sankat Mochan Hanuman Ashtak",
+    "artist": "Hariharan",
+    "album": "Devotional Essentials",
+    "duration": 17,
+    "audioUrl": "public/songs/sankat_mochan.wav",
+    "coverUrl": "./asset/card4img.jpeg"
+  },
+  {
+    "id": 205,
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "album": "Ram Siya Ram",
+    "duration": 16,
+    "audioUrl": "public/songs/ram_siya_ram.wav",
+    "coverUrl": "./asset/card5img.jpeg"
+  },
+  {
+    "id": 101,
+    "title": "Blue Eyes",
+    "artist": "Yo Yo Honey Singh",
+    "album": "Single",
+    "duration": 15,
+    "audioUrl": "public/songs/blue_eyes.wav",
+    "coverUrl": "./asset/card1img.jpeg"
+  },
+  {
+    "id": 102,
+    "title": "Desi Kalakaar",
+    "artist": "Yo Yo Honey Singh",
+    "album": "Desi Kalakaar",
+    "duration": 14,
+    "audioUrl": "public/songs/desi_kalakaar.wav",
+    "coverUrl": "./asset/card2img.jpeg"
+  },
+  {
+    "id": 103,
+    "title": "Love Dose",
+    "artist": "Yo Yo Honey Singh",
+    "album": "Desi Kalakaar",
+    "duration": 16,
+    "audioUrl": "public/songs/love_dose.wav",
+    "coverUrl": "./asset/card3img.jpeg"
+  },
+  {
+    "id": 104,
+    "title": "Dope Shope",
+    "artist": "Yo Yo Honey Singh ft. Deep Money",
+    "album": "International Villager",
+    "duration": 13,
+    "audioUrl": "public/songs/dope_shope.wav",
+    "coverUrl": "./asset/card4img.jpeg"
+  },
+  {
+    "id": 105,
+    "title": "Brown Rang",
+    "artist": "Yo Yo Honey Singh",
+    "album": "International Villager",
+    "duration": 15,
+    "audioUrl": "public/songs/brown_rang.wav",
+    "coverUrl": "./asset/card5img.jpeg"
+  },
+  {
+    "id": 1,
+    "title": "Top 50 - Global",
+    "artist": "Spotify Studios",
+    "album": "Global Hits",
+    "duration": 12,
+    "audioUrl": "public/songs/song1.wav",
+    "coverUrl": "./asset/card1img.jpeg"
+  },
+  {
+    "id": 2,
+    "title": "Trending Chill",
+    "artist": "Acoustic Vibe",
+    "album": "Trending Now",
+    "duration": 10,
+    "audioUrl": "public/songs/song2.wav",
+    "coverUrl": "./asset/card2img.jpeg"
+  },
+  {
+    "id": 3,
+    "title": "Midnight Serenade",
+    "artist": "Luna Echoes",
+    "album": "Night Beats",
+    "duration": 15,
+    "audioUrl": "public/songs/song3.wav",
+    "coverUrl": "./asset/card3img.jpeg"
+  },
+  {
+    "id": 4,
+    "title": "Lo-Fi Breeze",
+    "artist": "Chill Hop Master",
+    "album": "Focus & Relax",
+    "duration": 11,
+    "audioUrl": "public/songs/song4.wav",
+    "coverUrl": "./asset/card4img.jpeg"
+  },
+  {
+    "id": 5,
+    "title": "Mega Hits 2026",
+    "artist": "Pop Charts",
+    "album": "Featured Charts",
+    "duration": 12,
+    "audioUrl": "public/songs/song1.wav",
+    "coverUrl": "./asset/card5img.jpeg"
+  },
+  {
+    "id": 6,
+    "title": "Indie Pop Rewind",
+    "artist": "Indie Collective",
+    "album": "Top Charts",
+    "duration": 10,
+    "audioUrl": "public/songs/song2.wav",
+    "coverUrl": "./asset/card6img.jpeg"
+  },
+  {
+    "id": 7,
+    "title": "Cat Acoustic Chill",
+    "artist": "Whiskers & Guitar",
+    "album": "Pet Lounge",
+    "duration": 15,
+    "audioUrl": "public/songs/song3.wav",
+    "coverUrl": "./asset/card7img.jpeg"
+  },
+  {
+    "id": 8,
+    "title": "Bark & Bass Groove",
+    "artist": "Canine Beats",
+    "album": "Park Rhythms",
+    "duration": 11,
+    "audioUrl": "public/songs/song4.wav",
+    "coverUrl": "./asset/card8img.jpeg"
+  },
+  {
+    "id": 9,
+    "title": "Sunset Melodies",
+    "artist": "David Bartus",
+    "album": "Golden Hour",
+    "duration": 12,
+    "audioUrl": "public/songs/song1.wav",
+    "coverUrl": "./asset/card9img.jpeg"
+  },
+  {
+    "id": 10,
+    "title": "Night Walk Beats",
+    "artist": "City Lights",
+    "album": "Midnight Drive",
+    "duration": 10,
+    "audioUrl": "public/songs/song2.wav",
+    "coverUrl": "./asset/card10img.jpeg"
+  },
+  {
+    "id": 11,
+    "title": "Urban Rhythm",
+    "artist": "Metro Pulse",
+    "album": "Street Vibes",
+    "duration": 15,
+    "audioUrl": "public/songs/song3.wav",
+    "coverUrl": "./asset/card11img.jpeg"
+  },
+  {
+    "id": 12,
+    "title": "Acoustic Guitar Hits",
+    "artist": "Strings Attached",
+    "album": "Unplugged",
+    "duration": 11,
+    "audioUrl": "public/songs/song4.wav",
+    "coverUrl": "./asset/card1img.jpeg"
+  }
+]

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./asset/logo.png">
+     <title>Spotify-web Player: Music for everyone</title>
+     <link rel="stylesheet" href="style.css?v=1.3">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option" id="home-nav-btn" style="opacity:1; cursor: pointer;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option" id="search-nav-btn" style="cursor: pointer;">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+                <div class="nav-option" id="liked-songs-btn" style="cursor: pointer;">
+                    <i class="fa-solid fa-heart" style="color: #1bd760;"></i>
+                    <a href="#">Liked Songs</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="option">
+                    <div class="lib-option nav-option" id="your-library-btn" style="cursor: pointer;">
+                        <img src="./asset/library_icon.png" alt="Library">
+                        <a href="#">Your library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus" id="add-playlist-plus" title="Create playlist" style="cursor: pointer;"></i>
+                        <i class="fa-solid fa-arrow-right" title="Show more"></i>
+                    </div>
+                </div>
+                <div class="user-playlists-section" id="user-playlists-section">
+                    <!-- User created playlists will render here -->
+                </div>
+                <div class="lib-box">
+                    <div class="box">
+                        <p class="box-p1"><i class="fa-solid fa-music" style="margin-right: 6px;"></i>Create your first playlist</p>
+                        <p class="box-p2">It's easy, we'll help you</p>
+                        <button class="badge" id="create-playlist-btn" style="cursor: pointer;">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="box-p1"><i class="fa-solid fa-podcast" style="margin-right: 6px;"></i>Browse podcasts</p>
+                        <p class="box-p2">We'll keep you updated on new episodes</p>
+                        <button class="badge">Browse Podcast</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="./asset/backward_icon.png" title="Go back"/>
+                    <img src="./asset/forward_icon.png" class="hide" title="Go forward"/>
+                </div>
+                <div class="top-search-bar" id="top-search-bar">
+                    <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+                    <input type="text" id="backend-search-input" placeholder="What do you want to listen to?" />
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide"><i class="fa-solid fa-crown" style="margin-right: 5px; color: #ffd700;"></i>Explore Premium</button>
+                    <button class="badge nav-item dark-badge"><i class="fa-solid fa-circle-down" style="margin-right: 5px;"></i>Install App</button>
+                    <i class="fa-regular fa-bell nav-item icon-btn" title="What's new"></i>
+                    <i class="fa-solid fa-user nav-item icon-btn" id="user-profile-btn" title="User profile"></i>
+                </div>
+             </div>
+
+                <h2>🚩 Bajrang Bali Devotional Songs 🚩</h2>
+                <div class="cards-container">
+                    <div class="card" data-song-id="201">
+                        <div class="card-img-container">
+                            <img src="./asset/card1img.jpeg" class="card-img" alt="Shri Hanuman Chalisa"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Shri Hanuman Chalisa</p>
+                        <p class="card-info">Gulshan Kumar & Hariharan</p>
+                    </div>
+
+                    <div class="card" data-song-id="202">
+                        <div class="card-img-container">
+                            <img src="./asset/card2img.jpeg" class="card-img" alt="Bajrang Baan"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Bajrang Baan</p>
+                        <p class="card-info">Lakhbir Singh Lakkha</p>
+                    </div>
+
+                    <div class="card" data-song-id="203">
+                        <div class="card-img-container">
+                            <img src="./asset/card3img.jpeg" class="card-img" alt="Jai Shree Ram"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Jai Shree Ram</p>
+                        <p class="card-info">Ajay-Atul • Adipurush</p>
+                    </div>
+
+                    <div class="card" data-song-id="204">
+                        <div class="card-img-container">
+                            <img src="./asset/card4img.jpeg" class="card-img" alt="Sankat Mochan Hanuman Ashtak"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Sankat Mochan</p>
+                        <p class="card-info">Hariharan • Bhakti</p>
+                    </div>
+
+                    <div class="card" data-song-id="205">
+                        <div class="card-img-container">
+                            <img src="./asset/card5img.jpeg" class="card-img" alt="Ram Siya Ram"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Ram Siya Ram</p>
+                        <p class="card-info">Sachet Tandon</p>
+                    </div>
+                </div>
+
+                <h2>🔥 Best of Yo Yo Honey Singh 🔥</h2>
+                <div class="cards-container">
+                    <div class="card" data-song-id="101">
+                        <div class="card-img-container">
+                            <img src="./asset/card1img.jpeg" class="card-img" alt="Blue Eyes"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Blue Eyes</p>
+                        <p class="card-info">Yo Yo Honey Singh • Single</p>
+                    </div>
+
+                    <div class="card" data-song-id="102">
+                        <div class="card-img-container">
+                            <img src="./asset/card2img.jpeg" class="card-img" alt="Desi Kalakaar"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Desi Kalakaar</p>
+                        <p class="card-info">Yo Yo Honey Singh • Album</p>
+                    </div>
+
+                    <div class="card" data-song-id="103">
+                        <div class="card-img-container">
+                            <img src="./asset/card3img.jpeg" class="card-img" alt="Love Dose"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Love Dose</p>
+                        <p class="card-info">Yo Yo Honey Singh • Desi Kalakaar</p>
+                    </div>
+
+                    <div class="card" data-song-id="104">
+                        <div class="card-img-container">
+                            <img src="./asset/card4img.jpeg" class="card-img" alt="Dope Shope"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Dope Shope</p>
+                        <p class="card-info">Yo Yo Honey Singh • International</p>
+                    </div>
+
+                    <div class="card" data-song-id="105">
+                        <div class="card-img-container">
+                            <img src="./asset/card5img.jpeg" class="card-img" alt="Brown Rang"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Brown Rang</p>
+                        <p class="card-info">Yo Yo Honey Singh • Hits</p>
+                    </div>
+                </div>
+
+                <h2>Recently Played</h2>
+                <div class="cards-container">
+                    <div class="card" data-song-id="1">
+                        <div class="card-img-container">
+                            <img src="./asset/card1img.jpeg" class="card-img" alt="Top 50 Global"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Top 50 - Global</p>
+                        <p class="card-info">Spotify Studios • Global Hits</p>
+                    </div>
+
+                    <div class="card" data-song-id="2">
+                        <div class="card-img-container">
+                            <img src="./asset/card2img.jpeg" class="card-img" alt="Trending Chill"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Trending Chill</p>
+                        <p class="card-info">Acoustic Vibe • Trending Now</p>
+                    </div>
+
+                    <div class="card" data-song-id="3">
+                        <div class="card-img-container">
+                            <img src="./asset/card3img.jpeg" class="card-img" alt="Midnight Serenade"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Midnight Serenade</p>
+                        <p class="card-info">Luna Echoes • Night Beats</p>
+                    </div>
+
+                    <div class="card" data-song-id="4">
+                        <div class="card-img-container">
+                            <img src="./asset/card4img.jpeg" class="card-img" alt="Lo-Fi Breeze"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Lo-Fi Breeze</p>
+                        <p class="card-info">Chill Hop Master • Focus</p>
+                    </div>
+                </div>
+
+                <h2>Trending Now Near You</h2>
+                <div class="cards-container">
+                    <div class="card" data-song-id="5">
+                        <div class="card-img-container">
+                            <img src="./asset/card5img.jpeg" class="card-img" alt="Mega Hits 2026"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Mega Hits 2026</p>
+                        <p class="card-info">Pop Charts • Featured</p>
+                    </div>
+
+                    <div class="card" data-song-id="6">
+                        <div class="card-img-container">
+                            <img src="./asset/card6img.jpeg" class="card-img" alt="Indie Pop Rewind"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Indie Pop Rewind</p>
+                        <p class="card-info">Indie Collective • Top Charts</p>
+                    </div>
+
+                    <div class="card" data-song-id="7">
+                        <div class="card-img-container">
+                            <img src="./asset/card7img.jpeg" class="card-img" alt="Cat Acoustic Chill"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Cat Acoustic Chill</p>
+                        <p class="card-info">Whiskers & Guitar • Lounge</p>
+                    </div>
+
+                    <div class="card" data-song-id="8">
+                        <div class="card-img-container">
+                            <img src="./asset/card8img.jpeg" class="card-img" alt="Bark & Bass Groove"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Bark & Bass Groove</p>
+                        <p class="card-info">Canine Beats • Park Rhythms</p>
+                    </div>
+                </div>
+
+                <h2>Popular Artists</h2>
+                <div class="cards-container">
+                    <div class="card artist-card" data-song-id="9">
+                        <div class="card-img-container">
+                            <img src="./asset/card9img.jpeg" class="card-img artist-img" alt="David Bartus"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">David Bartus</p>
+                        <p class="card-info">Artist • 45M Listeners</p>
+                    </div>
+
+                    <div class="card artist-card" data-song-id="10">
+                        <div class="card-img-container">
+                            <img src="./asset/card10img.jpeg" class="card-img artist-img" alt="City Lights"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">City Lights</p>
+                        <p class="card-info">Artist • 32M Listeners</p>
+                    </div>
+
+                    <div class="card artist-card" data-song-id="11">
+                        <div class="card-img-container">
+                            <img src="./asset/card11img.jpeg" class="card-img artist-img" alt="Metro Pulse"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Metro Pulse</p>
+                        <p class="card-info">Artist • 28M Listeners</p>
+                    </div>
+
+                    <div class="card artist-card" data-song-id="7">
+                        <div class="card-img-container">
+                            <img src="./asset/card7img.jpeg" class="card-img artist-img" alt="Whiskers"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Whiskers</p>
+                        <p class="card-info">Artist • 19M Listeners</p>
+                    </div>
+                </div>
+
+                <h2>Featured Charts & Made For You</h2>
+                <div class="cards-container">
+                    <div class="card" data-song-id="9">
+                        <div class="card-img-container">
+                            <img src="./asset/card9img.jpeg" class="card-img" alt="Sunset Melodies"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Sunset Melodies</p>
+                        <p class="card-info">David Bartus • Golden Hour</p>
+                    </div>
+
+                    <div class="card" data-song-id="10">
+                        <div class="card-img-container">
+                            <img src="./asset/card10img.jpeg" class="card-img" alt="Night Walk Beats"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Night Walk Beats</p>
+                        <p class="card-info">City Lights • Midnight Drive</p>
+                    </div>
+
+                    <div class="card" data-song-id="11">
+                        <div class="card-img-container">
+                            <img src="./asset/card11img.jpeg" class="card-img" alt="Urban Rhythm"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Urban Rhythm</p>
+                        <p class="card-info">Metro Pulse • Street Vibes</p>
+                    </div>
+
+                    <div class="card" data-song-id="12">
+                        <div class="card-img-container">
+                            <img src="./asset/card1img.jpeg" class="card-img" alt="Acoustic Guitar Hits"/>
+                            <div class="play-hover-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <p class="card-title">Acoustic Guitar Hits</p>
+                        <p class="card-info">Strings Attached • Unplugged</p>
+                    </div>
+                </div>
+                <div class="footer">
+                    <div class="line"></div>
+                </div>
+
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <img id="album-img" src="./asset/card1img.jpeg" class="album-art" alt="Album Cover"/>
+                <div class="album-details">
+                    <div id="song-title" class="song-title">Top 50 - Global</div>
+                    <div id="song-artist" class="song-artist">Spotify Studios</div>
+                </div>
+                <i class="fa-regular fa-heart album-icon" id="like-btn" title="Save to Your Library"></i>
+                <i class="fa-solid fa-clone album-icon" id="pip-btn" title="Picture in Picture"></i>
+            </div>
+            <div class="player">
+                <div class="player-control">
+                    <i class="fa-solid fa-shuffle player-control-icon" id="shuffle-btn" title="Enable Shuffle"></i>
+                    <i class="fa-solid fa-backward-step player-control-icon" id="prev-btn" title="Previous Track"></i>
+                    <i class="fa-solid fa-circle-play" id="play-pause-btn" title="Play/Pause"></i>
+                    <i class="fa-solid fa-forward-step player-control-icon" id="next-btn" title="Next Track"></i>
+                    <i class="fa-solid fa-repeat player-control-icon" id="repeat-btn" title="Enable Repeat"></i>
+                </div>
+                <div class="playback-bar">
+                    <span class="curr-time" id="curr-time">00:00</span>
+                    <input type="range" min="0" max="100" value="0" class="progress-bar" id="progress-bar" step="1">
+                    <span class="tot-time" id="tot-time">00:00</span>
+                </div>
+            </div>
+            <div class="controls">
+                <i class="fa-solid fa-microphone control-icon" title="Lyrics"></i>
+                <i class="fa-solid fa-bars-staggered control-icon" title="Queue"></i>
+                <i class="fa-solid fa-laptop-code control-icon" title="Connect to a device"></i>
+                <i class="fa-solid fa-volume-high control-icon" id="volume-icon" title="Mute/Unmute"></i>
+                <input type="range" min="0" max="100" value="80" class="volume-bar" id="volume-bar">
+                <i class="fa-solid fa-up-right-and-down-left-from-center control-icon" id="fullscreen-btn" title="Full Screen"></i>
+            </div>
+        </div> 
+    </div>
+    <script src="app.js?v=1.2"></script>
+</body>
+</html>
